@@ -1,0 +1,979 @@
+2025-08-09 14:56:27,698 | root                 | ERROR    | Config loading failed: <string>:48 Unexpected """ at column 3
+2025-08-09 14:56:27,726 | __main__             | ERROR    | Full traceback:
+2025-08-09 14:58:04,202 | root                 | ERROR    | Config loading failed: 'SecureConfig' object has no attribute 'validation_rules'
+2025-08-09 14:58:04,214 | __main__             | ERROR    | Full traceback:
+2025-08-09 14:59:23,186 | __main__             | INFO     | [INIT] Initializing HyperTicky Pro components...
+2025-08-09 14:59:23,217 | root                 | ERROR    | Config loading failed: 'SecureConfig' object has no attribute 'validation_rules'
+2025-08-09 14:59:23,231 | __main__             | ERROR    | Full traceback:
+2025-08-09 15:05:17,393 | __main__             | INFO     | [INIT] Initializing HyperTicky Pro components...
+2025-08-09 15:05:17,399 | __main__             | ERROR    | Full traceback:
+2025-08-10 08:22:27,274 | __main__             | INFO     | [INIT] Initializing HyperTicky Pro components...
+2025-08-10 08:22:27,289 | __main__             | ERROR    | Full traceback:
+2025-08-10 08:24:56,010 | __main__             | INFO     | [INIT] Initializing HyperTicky Pro components...
+2025-08-10 08:24:56,335 | discord.client       | INFO     | logging in using static token
+2025-08-10 08:25:01,224 | database             | ERROR    | Failed to connect to MariaDB: (2003, "Can't connect to MySQL server on 'localhost'")
+2025-08-10 08:25:01,227 | database             | INFO     | Falling back to SQLite
+2025-08-10 08:25:04,287 | discord.gateway      | INFO     | Shard ID None has connected to Gateway (Session ID: 6c795330c62f55cbb44e65b8d728f4a1).
+2025-08-10 08:25:06,324 | __main__             | INFO     | ============================================================
+2025-08-10 08:25:23,611 | __main__             | INFO     | ============================================================
+2025-08-10 08:25:23,629 | __main__             | INFO     | ============================================================
+2025-08-10 08:32:51,138 | __main__             | INFO     | [INIT] Initializing HyperTicky Pro components...
+2025-08-10 08:32:51,407 | discord.client       | INFO     | logging in using static token
+2025-08-10 08:32:56,211 | database             | ERROR    | Failed to connect to MariaDB: (2003, "Can't connect to MySQL server on 'localhost'")
+2025-08-10 08:32:56,211 | database             | INFO     | Falling back to SQLite
+2025-08-10 08:32:58,869 | discord.gateway      | INFO     | Shard ID None has connected to Gateway (Session ID: 8b5dc0dfff71a3d4352a2aa70ba67c5a).
+2025-08-10 08:33:00,944 | __main__             | INFO     | ============================================================
+2025-08-10 08:33:18,333 | __main__             | INFO     | ============================================================
+2025-08-10 08:33:18,337 | __main__             | INFO     | ============================================================
+2025-08-10 08:37:29,347 | __main__             | INFO     | 🔧 Initializing HyperTicky Pro...
+2025-08-10 08:37:29,348 | __main__             | INFO     | [INIT] Initializing HyperTicky Pro components...
+2025-08-10 08:37:29,632 | __main__             | INFO     | ✅ Secure configuration loaded
+2025-08-10 08:37:29,633 | __main__             | INFO     | ✅ Licensed persistent views registered
+2025-08-10 08:37:29,633 | __main__             | INFO     | ✅ HyperTicky Pro initialized successfully
+2025-08-10 08:37:29,633 | __main__             | INFO     | 🚀 Starting HyperTicky Pro...
+2025-08-10 08:37:29,633 | discord.client       | INFO     | logging in using static token
+2025-08-10 08:37:30,429 | __main__             | INFO     | 🚀 Starting HyperTicky Pro setup process...
+2025-08-10 08:37:30,429 | __main__             | INFO     | 🔐 Validating license...
+2025-08-10 08:37:30,430 | __main__             | ERROR    | ❌ License validation failed: License validation failed
+2025-08-10 08:37:30,430 | __main__             | INFO     | 🔄 Continuing in trial mode...
+2025-08-10 08:37:30,430 | __main__             | INFO     | 🗄️ Initializing database...
+2025-08-10 08:37:34,504 | database             | ERROR    | Failed to connect to MariaDB: (2003, "Can't connect to MySQL server on 'localhost'")
+2025-08-10 08:37:34,508 | database             | INFO     | Falling back to SQLite
+2025-08-10 08:37:34,530 | __main__             | INFO     | ✅ Database connection established
+2025-08-10 08:37:34,531 | __main__             | INFO     | ✅ Database functionality verified
+2025-08-10 08:37:34,532 | __main__             | INFO     | 📦 Loading cogs based on license tier...
+2025-08-10 08:37:34,532 | __main__             | INFO     | 📋 Loading core cogs...
+2025-08-10 08:37:34,536 | __main__             | ERROR    |   ❌ cogs.tickets - Load failed: parameter 'kwargs' is missing a type annotation in callback 'LicenseValidator.require_feature.<locals>.decorator.<locals>.wrapper'
+2025-08-10 08:37:34,537 | __main__             | INFO     |   ✅ priorities - Priority system
+2025-08-10 08:37:34,539 | __main__             | INFO     | 🔐 Loading licensed features...
+2025-08-10 08:37:34,540 | __main__             | INFO     |   🔒 reports - Requires higher license (current: trial)
+2025-08-10 08:37:34,542 | __main__             | INFO     |   🔒 applications - Requires higher license (current: trial)
+2025-08-10 08:37:34,542 | __main__             | INFO     |   🔒 suggestions - Requires higher license (current: trial)
+2025-08-10 08:37:34,542 | __main__             | INFO     |   🔒 faq_system - Requires higher license (current: trial)
+2025-08-10 08:37:34,542 | __main__             | INFO     |   🔒 canned_responses - Requires higher license (current: trial)
+2025-08-10 08:37:34,542 | __main__             | INFO     |   🔒 advanced_analytics - Requires higher license (current: trial)
+2025-08-10 08:37:34,542 | __main__             | INFO     | 🛠️ Loading utility cogs...
+2025-08-10 08:37:34,544 | __main__             | INFO     |   ✅ restart_recovery - System recovery and monitoring
+2025-08-10 08:37:34,548 | __main__             | ERROR    |   ❌ cogs.updater - Load failed: 'SecureConfig' object has no attribute 'get'
+2025-08-10 08:37:34,549 | __main__             | INFO     |   ✅ statistics - Statistics system (Event-driven)
+2025-08-10 08:37:34,550 | __main__             | INFO     | 📦 Cog loading complete: 3 loaded, 8 skipped
+2025-08-10 08:37:34,550 | __main__             | INFO     | 📊 Setting up event-driven statistics...
+2025-08-10 08:37:34,550 | __main__             | WARNING  | ⚠️ Statistics cog not available - event system disabled
+2025-08-10 08:37:34,550 | __main__             | INFO     | 🎨 Updating UI components...
+2025-08-10 08:37:36,554 | __main__             | INFO     | ✅ Updated category options: Billing Issue, Bug Report, General Support, Report Mod Abuse, Report Player
+2025-08-10 08:37:36,555 | __main__             | INFO     | 🎯 HyperTicky Pro setup completed successfully
+2025-08-10 08:37:37,212 | discord.gateway      | INFO     | Shard ID None has connected to Gateway (Session ID: 6c548e5ca98ce10f3b2d79035df944f7).
+2025-08-10 08:37:39,225 | __main__             | INFO     | ============================================================
+2025-08-10 08:37:39,227 | __main__             | INFO     | 🎫 HyperTicky Pro - READY FOR SERVICE
+2025-08-10 08:37:39,227 | __main__             | INFO     | 🤖 Bot: HyperTickets#7962 (ID: 1028817148539322388)
+2025-08-10 08:37:39,228 | __main__             | INFO     | ⏱️ Startup Time: 9.59 seconds
+2025-08-10 08:37:39,228 | __main__             | INFO     | 🌐 Guilds: 2 connected
+2025-08-10 08:37:39,229 | __main__             | INFO     | 👥 Users: 42 total
+2025-08-10 08:37:39,229 | __main__             | INFO     | 🔧 Cogs: 3 loaded
+2025-08-10 08:37:39,229 | __main__             | INFO     | ✅ Target Guild: Hyper Abyss (32 members)
+2025-08-10 08:37:39,230 | __main__             | INFO     | 📜 License: TRIAL MODE
+2025-08-10 08:37:39,231 | __main__             | INFO     | 🎯 Trial: 14 days remaining
+2025-08-10 08:37:39,231 | __main__             | INFO     | 🔄 Syncing slash commands...
+2025-08-10 08:37:39,232 | __main__             | INFO     |   ✅ PrioritiesCog: 4 commands registered
+2025-08-10 08:37:39,232 | __main__             | INFO     |   ✅ RestartRecoveryCog: 4 commands registered
+2025-08-10 08:37:39,233 | __main__             | INFO     |   ✅ StatisticsCog: 4 commands registered
+2025-08-10 08:37:39,453 | __main__             | INFO     | ✅ Command sync complete: 12 commands active
+2025-08-10 08:37:39,453 | __main__             | INFO     | 📋 Active commands: add_priority, remove_priority, list_priorities, priority_info, reload_cog, restart_info, force_stats_update, health_check, post_statistics, ticket_stats, user_stats, cleanup_statistics
+2025-08-10 08:37:39,453 | __main__             | INFO     | 🔄 Auto-refreshing existing panels...
+2025-08-10 08:37:51,222 | __main__             | INFO     |   ✅ Ticket panel refreshed in #application-panel
+2025-08-10 08:37:51,655 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-panel
+2025-08-10 08:37:51,897 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-panel
+2025-08-10 08:37:52,782 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-toastytoast007-general-support
+2025-08-10 08:37:53,296 | __main__             | INFO     |   ✅ Ticket panel refreshed in #report-mod-abuse-toastytoast007
+2025-08-10 08:37:53,811 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-toastytoast007-billing-issue
+2025-08-10 08:37:54,559 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-toastytoast007-general-support
+2025-08-10 08:37:54,956 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-howdoyoudosir-general-support
+2025-08-10 08:37:54,957 | __main__             | INFO     | ✅ Auto-refresh complete: 8 panels updated
+2025-08-10 08:37:54,957 | __main__             | INFO     | 🎯 Feature Status (License: TRIAL):
+2025-08-10 08:37:54,960 | __main__             | INFO     |   ✅ Core Ticketing
+2025-08-10 08:37:54,961 | __main__             | INFO     |   🔒 Player/Mod Reports (requires upgrade)
+2025-08-10 08:37:54,962 | __main__             | INFO     |   🔒 Staff Applications (requires upgrade)
+2025-08-10 08:37:54,962 | __main__             | INFO     |   🔒 Community Suggestions (requires upgrade)
+2025-08-10 08:37:54,962 | __main__             | INFO     |   🔒 Advanced Analytics (requires upgrade)
+2025-08-10 08:37:54,966 | __main__             | INFO     |   🔒 Multi-Guild Support (requires upgrade)
+2025-08-10 08:37:54,967 | __main__             | INFO     |   🔒 White Label Branding (requires upgrade)
+2025-08-10 08:37:54,968 | __main__             | INFO     | ============================================================
+2025-08-10 08:37:54,970 | __main__             | INFO     | 🚀 HyperTicky Pro is FULLY OPERATIONAL!
+2025-08-10 08:37:54,970 | __main__             | INFO     | 📞 Support: https://support.hyperticky.com
+2025-08-10 08:37:54,973 | __main__             | INFO     | 📖 Docs: https://docs.hyperticky.com
+2025-08-10 08:37:54,974 | __main__             | INFO     | ============================================================
+2025-08-10 08:39:14,912 | __main__             | INFO     | 🔄 Initiating HyperTicky Pro shutdown...
+2025-08-10 08:39:14,913 | __main__             | INFO     | ✅ Database connection closed
+2025-08-10 08:39:14,914 | __main__             | INFO     | 📊 Session Stats: 0 commands, 0 errors
+2025-08-10 08:39:14,914 | __main__             | INFO     | ⏱️ Total Uptime: 0:01:45.280060
+2025-08-10 08:39:14,914 | __main__             | INFO     | ✅ HyperTicky Pro shutdown complete
+2025-08-10 08:41:00,949 | __main__             | INFO     | 🔧 Initializing HyperTicky Pro...
+2025-08-10 08:41:00,950 | __main__             | INFO     | [INIT] Initializing HyperTicky Pro components...
+2025-08-10 08:41:01,257 | __main__             | INFO     | ✅ Secure configuration loaded
+2025-08-10 08:41:01,258 | __main__             | INFO     | ✅ Licensed persistent views registered
+2025-08-10 08:41:01,258 | __main__             | INFO     | ✅ HyperTicky Pro initialized successfully
+2025-08-10 08:41:01,258 | __main__             | INFO     | 🚀 Starting HyperTicky Pro...
+2025-08-10 08:41:01,259 | discord.client       | INFO     | logging in using static token
+2025-08-10 08:41:02,238 | __main__             | INFO     | 🚀 Starting HyperTicky Pro setup process...
+2025-08-10 08:41:02,238 | __main__             | INFO     | 🔐 Validating license...
+2025-08-10 08:41:02,239 | __main__             | ERROR    | ❌ License validation failed: License validation failed
+2025-08-10 08:41:02,240 | __main__             | INFO     | 🔄 Continuing in trial mode...
+2025-08-10 08:41:02,241 | __main__             | INFO     | 🗄️ Initializing database...
+2025-08-10 08:41:06,324 | database             | ERROR    | Failed to connect to MariaDB: (2003, "Can't connect to MySQL server on 'localhost'")
+2025-08-10 08:41:06,324 | database             | INFO     | Falling back to SQLite
+2025-08-10 08:41:06,343 | __main__             | INFO     | ✅ Database connection established
+2025-08-10 08:41:06,345 | __main__             | INFO     | ✅ Database functionality verified
+2025-08-10 08:41:06,345 | __main__             | INFO     | 📦 Loading cogs based on license tier...
+2025-08-10 08:41:06,346 | __main__             | INFO     | 📋 Loading core cogs...
+2025-08-10 08:41:06,348 | __main__             | ERROR    |   ❌ cogs.tickets - Load failed: parameter 'kwargs' is missing a type annotation in callback 'LicenseValidator.require_feature.<locals>.decorator.<locals>.wrapper'
+2025-08-10 08:41:06,351 | __main__             | INFO     |   ✅ priorities - Priority system
+2025-08-10 08:41:06,351 | __main__             | INFO     | 🔐 Loading licensed features...
+2025-08-10 08:41:06,351 | __main__             | INFO     |   🔒 reports - Requires higher license (current: trial)
+2025-08-10 08:41:06,352 | __main__             | INFO     |   🔒 applications - Requires higher license (current: trial)
+2025-08-10 08:41:06,352 | __main__             | INFO     |   🔒 suggestions - Requires higher license (current: trial)
+2025-08-10 08:41:06,352 | __main__             | INFO     |   🔒 faq_system - Requires higher license (current: trial)
+2025-08-10 08:41:06,352 | __main__             | INFO     |   🔒 canned_responses - Requires higher license (current: trial)
+2025-08-10 08:41:06,353 | __main__             | INFO     |   🔒 advanced_analytics - Requires higher license (current: trial)
+2025-08-10 08:41:06,353 | __main__             | INFO     | 🛠️ Loading utility cogs...
+2025-08-10 08:41:06,355 | __main__             | INFO     |   ✅ restart_recovery - System recovery and monitoring
+2025-08-10 08:41:06,358 | __main__             | ERROR    |   ❌ cogs.updater - Load failed: 'SecureConfig' object has no attribute 'get'
+2025-08-10 08:41:06,359 | __main__             | INFO     |   ✅ statistics - Statistics system (Event-driven)
+2025-08-10 08:41:06,360 | __main__             | INFO     | 📦 Cog loading complete: 3 loaded, 8 skipped
+2025-08-10 08:41:06,360 | __main__             | INFO     | 📊 Setting up event-driven statistics...
+2025-08-10 08:41:06,360 | __main__             | WARNING  | ⚠️ Statistics cog not available - event system disabled
+2025-08-10 08:41:06,360 | __main__             | INFO     | 🎨 Updating UI components...
+2025-08-10 08:41:08,365 | __main__             | INFO     | ✅ Updated category options: Billing Issue, Bug Report, General Support, Report Mod Abuse, Report Player
+2025-08-10 08:41:08,366 | __main__             | INFO     | 🎯 HyperTicky Pro setup completed successfully
+2025-08-10 08:41:09,104 | discord.gateway      | INFO     | Shard ID None has connected to Gateway (Session ID: ea1b772f9ff3f5924fed58e7ce837cf2).
+2025-08-10 08:41:11,126 | __main__             | INFO     | ============================================================
+2025-08-10 08:41:11,127 | __main__             | INFO     | 🎫 HyperTicky Pro - READY FOR SERVICE
+2025-08-10 08:41:11,128 | __main__             | INFO     | 🤖 Bot: HyperTickets#7962 (ID: 1028817148539322388)
+2025-08-10 08:41:11,128 | __main__             | INFO     | ⏱️ Startup Time: 9.87 seconds
+2025-08-10 08:41:11,129 | __main__             | INFO     | 🌐 Guilds: 2 connected
+2025-08-10 08:41:11,129 | __main__             | INFO     | 👥 Users: 42 total
+2025-08-10 08:41:11,129 | __main__             | INFO     | 🔧 Cogs: 3 loaded
+2025-08-10 08:41:11,130 | __main__             | INFO     | ✅ Target Guild: Hyper Abyss (32 members)
+2025-08-10 08:41:11,130 | __main__             | INFO     | 📜 License: TRIAL MODE
+2025-08-10 08:41:11,131 | __main__             | INFO     | 🎯 Trial: 14 days remaining
+2025-08-10 08:41:11,133 | __main__             | INFO     | 🔄 Syncing slash commands...
+2025-08-10 08:41:11,133 | __main__             | INFO     |   ✅ PrioritiesCog: 4 commands registered
+2025-08-10 08:41:11,134 | __main__             | INFO     |   ✅ RestartRecoveryCog: 4 commands registered
+2025-08-10 08:41:11,134 | __main__             | INFO     |   ✅ StatisticsCog: 4 commands registered
+2025-08-10 08:41:11,384 | __main__             | INFO     | ✅ Command sync complete: 12 commands active
+2025-08-10 08:41:11,384 | __main__             | INFO     | 📋 Active commands: add_priority, remove_priority, list_priorities, priority_info, reload_cog, restart_info, force_stats_update, health_check, post_statistics, ticket_stats, user_stats, cleanup_statistics
+2025-08-10 08:41:11,385 | __main__             | INFO     | 🔄 Auto-refreshing existing panels...
+2025-08-10 08:41:23,372 | __main__             | INFO     |   ✅ Ticket panel refreshed in #application-panel
+2025-08-10 08:41:23,817 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-panel
+2025-08-10 08:41:24,118 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-panel
+2025-08-10 08:41:25,255 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-toastytoast007-general-support
+2025-08-10 08:41:25,976 | __main__             | INFO     |   ✅ Ticket panel refreshed in #report-mod-abuse-toastytoast007
+2025-08-10 08:41:26,548 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-toastytoast007-billing-issue
+2025-08-10 08:41:27,463 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-toastytoast007-general-support
+2025-08-10 08:41:28,027 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-howdoyoudosir-general-support
+2025-08-10 08:41:28,028 | __main__             | INFO     | ✅ Auto-refresh complete: 8 panels updated
+2025-08-10 08:41:28,029 | __main__             | INFO     | 🎯 Feature Status (License: TRIAL):
+2025-08-10 08:41:28,030 | __main__             | INFO     |   ✅ Core Ticketing
+2025-08-10 08:41:28,030 | __main__             | INFO     |   🔒 Player/Mod Reports (requires upgrade)
+2025-08-10 08:41:28,031 | __main__             | INFO     |   🔒 Staff Applications (requires upgrade)
+2025-08-10 08:41:28,032 | __main__             | INFO     |   🔒 Community Suggestions (requires upgrade)
+2025-08-10 08:41:28,032 | __main__             | INFO     |   🔒 Advanced Analytics (requires upgrade)
+2025-08-10 08:41:28,033 | __main__             | INFO     |   🔒 Multi-Guild Support (requires upgrade)
+2025-08-10 08:41:28,034 | __main__             | INFO     |   🔒 White Label Branding (requires upgrade)
+2025-08-10 08:41:28,034 | __main__             | INFO     | ============================================================
+2025-08-10 08:41:28,035 | __main__             | INFO     | 🚀 HyperTicky Pro is FULLY OPERATIONAL!
+2025-08-10 08:41:28,035 | __main__             | INFO     | 📞 Support: https://support.hyperticky.com
+2025-08-10 08:41:28,036 | __main__             | INFO     | 📖 Docs: https://docs.hyperticky.com
+2025-08-10 08:41:28,036 | __main__             | INFO     | ============================================================
+2025-08-10 08:59:32,831 | __main__             | INFO     | 🔧 Initializing HyperTicky Pro...
+2025-08-10 08:59:32,832 | __main__             | INFO     | [INIT] Initializing HyperTicky Pro components...
+2025-08-10 08:59:33,136 | __main__             | INFO     | ✅ Secure configuration loaded
+2025-08-10 08:59:33,137 | __main__             | INFO     | ✅ Licensed persistent views registered
+2025-08-10 08:59:33,137 | __main__             | INFO     | ✅ HyperTicky Pro initialized successfully
+2025-08-10 08:59:33,137 | __main__             | INFO     | 🚀 Starting HyperTicky Pro...
+2025-08-10 08:59:33,137 | discord.client       | INFO     | logging in using static token
+2025-08-10 08:59:33,802 | __main__             | INFO     | 🚀 Starting HyperTicky Pro setup process...
+2025-08-10 08:59:33,802 | __main__             | INFO     | 🔐 Validating license...
+2025-08-10 08:59:33,803 | __main__             | ERROR    | ❌ License validation failed: License validation failed
+2025-08-10 08:59:33,803 | __main__             | INFO     | 🔄 Continuing in trial mode...
+2025-08-10 08:59:33,803 | __main__             | INFO     | 🗄️ Initializing database...
+2025-08-10 08:59:37,898 | database             | ERROR    | Failed to connect to MariaDB: (2003, "Can't connect to MySQL server on 'localhost'")
+2025-08-10 08:59:37,899 | database             | INFO     | Falling back to SQLite
+2025-08-10 08:59:37,907 | __main__             | INFO     | ✅ Database connection established
+2025-08-10 08:59:37,907 | __main__             | INFO     | ✅ Database functionality verified
+2025-08-10 08:59:37,907 | __main__             | INFO     | 📦 Loading cogs based on license tier...
+2025-08-10 08:59:37,908 | __main__             | INFO     | 📋 Loading core cogs...
+2025-08-10 08:59:37,909 | __main__             | ERROR    |   ❌ cogs.tickets - Load failed: parameter 'kwargs' is missing a type annotation in callback 'LicenseValidator.require_feature.<locals>.decorator.<locals>.wrapper'
+2025-08-10 08:59:37,910 | __main__             | INFO     |   ✅ priorities - Priority system
+2025-08-10 08:59:37,910 | __main__             | INFO     | 🔐 Loading licensed features...
+2025-08-10 08:59:37,910 | __main__             | INFO     |   🔒 reports - Requires higher license (current: trial)
+2025-08-10 08:59:37,910 | __main__             | INFO     |   🔒 applications - Requires higher license (current: trial)
+2025-08-10 08:59:37,910 | __main__             | INFO     |   🔒 suggestions - Requires higher license (current: trial)
+2025-08-10 08:59:37,911 | __main__             | INFO     |   🔒 faq_system - Requires higher license (current: trial)
+2025-08-10 08:59:37,911 | __main__             | INFO     |   🔒 canned_responses - Requires higher license (current: trial)
+2025-08-10 08:59:37,911 | __main__             | INFO     |   🔒 advanced_analytics - Requires higher license (current: trial)
+2025-08-10 08:59:37,911 | __main__             | INFO     | 🛠️ Loading utility cogs...
+2025-08-10 08:59:37,912 | __main__             | INFO     |   ✅ restart_recovery - System recovery and monitoring
+2025-08-10 08:59:37,932 | __main__             | INFO     |   ✅ updater - Auto-update system
+2025-08-10 08:59:37,940 | __main__             | ERROR    |   ❌ cogs.statistics - Load failed: parameter 'kwargs' is missing a type annotation in callback 'LicenseValidator.require_feature.<locals>.decorator.<locals>.wrapper'
+2025-08-10 08:59:37,940 | __main__             | INFO     | 📦 Cog loading complete: 3 loaded, 7 skipped
+2025-08-10 08:59:37,940 | __main__             | INFO     | 📊 Setting up event-driven statistics...
+2025-08-10 08:59:37,946 | __main__             | ERROR    | ❌ Statistics setup failed: parameter 'kwargs' is missing a type annotation in callback 'LicenseValidator.require_feature.<locals>.decorator.<locals>.wrapper'
+2025-08-10 08:59:37,946 | __main__             | INFO     | 🎨 Updating UI components...
+2025-08-10 08:59:39,962 | __main__             | INFO     | ✅ Updated category options: Billing Issue, Bug Report, General Support, Report Mod Abuse, Report Player
+2025-08-10 08:59:39,962 | __main__             | INFO     | 🎯 HyperTicky Pro setup completed successfully
+2025-08-10 08:59:40,637 | discord.gateway      | INFO     | Shard ID None has connected to Gateway (Session ID: a1efb49ed26b784b95e085fbae77edee).
+2025-08-10 08:59:42,657 | __main__             | INFO     | ============================================================
+2025-08-10 08:59:42,657 | __main__             | INFO     | 🎫 HyperTicky Pro - READY FOR SERVICE
+2025-08-10 08:59:42,658 | __main__             | INFO     | 🤖 Bot: HyperTickets#7962 (ID: 1028817148539322388)
+2025-08-10 08:59:42,658 | __main__             | INFO     | ⏱️ Startup Time: 9.52 seconds
+2025-08-10 08:59:42,659 | __main__             | INFO     | 🌐 Guilds: 2 connected
+2025-08-10 08:59:42,659 | __main__             | INFO     | 👥 Users: 42 total
+2025-08-10 08:59:42,660 | __main__             | INFO     | 🔧 Cogs: 3 loaded
+2025-08-10 08:59:42,660 | __main__             | INFO     | ✅ Target Guild: Hyper Abyss (32 members)
+2025-08-10 08:59:42,661 | __main__             | INFO     | 📜 License: TRIAL MODE
+2025-08-10 08:59:42,661 | __main__             | INFO     | 🎯 Trial: 14 days remaining
+2025-08-10 08:59:42,661 | __main__             | INFO     | 🔄 Syncing slash commands...
+2025-08-10 08:59:42,662 | __main__             | INFO     |   ✅ PrioritiesCog: 4 commands registered
+2025-08-10 08:59:42,662 | __main__             | INFO     |   ✅ RestartRecoveryCog: 4 commands registered
+2025-08-10 08:59:42,663 | __main__             | INFO     |   ✅ UpdaterCog: 1 commands registered
+2025-08-10 08:59:42,857 | __main__             | INFO     | ✅ Command sync complete: 9 commands active
+2025-08-10 08:59:42,857 | __main__             | INFO     | 📋 Active commands: add_priority, remove_priority, list_priorities, priority_info, reload_cog, restart_info, force_stats_update, health_check, update
+2025-08-10 08:59:42,857 | __main__             | INFO     | 🔄 Auto-refreshing existing panels...
+2025-08-10 08:59:53,970 | __main__             | INFO     |   ✅ Ticket panel refreshed in #application-panel
+2025-08-10 08:59:54,436 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-panel
+2025-08-10 08:59:54,678 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-panel
+2025-08-10 08:59:55,783 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-toastytoast007-general-support
+2025-08-10 08:59:56,257 | __main__             | INFO     |   ✅ Ticket panel refreshed in #report-mod-abuse-toastytoast007
+2025-08-10 08:59:56,887 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-toastytoast007-billing-issue
+2025-08-10 08:59:59,111 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-toastytoast007-general-support
+2025-08-10 08:59:59,622 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-howdoyoudosir-general-support
+2025-08-10 08:59:59,623 | __main__             | INFO     | ✅ Auto-refresh complete: 8 panels updated
+2025-08-10 08:59:59,623 | __main__             | INFO     | 🎯 Feature Status (License: TRIAL):
+2025-08-10 08:59:59,623 | __main__             | INFO     |   ✅ Core Ticketing
+2025-08-10 08:59:59,624 | __main__             | INFO     |   🔒 Player/Mod Reports (requires upgrade)
+2025-08-10 08:59:59,624 | __main__             | INFO     |   🔒 Staff Applications (requires upgrade)
+2025-08-10 08:59:59,624 | __main__             | INFO     |   🔒 Community Suggestions (requires upgrade)
+2025-08-10 08:59:59,625 | __main__             | INFO     |   🔒 Advanced Analytics (requires upgrade)
+2025-08-10 08:59:59,625 | __main__             | INFO     |   🔒 Multi-Guild Support (requires upgrade)
+2025-08-10 08:59:59,625 | __main__             | INFO     |   🔒 White Label Branding (requires upgrade)
+2025-08-10 08:59:59,625 | __main__             | INFO     | ============================================================
+2025-08-10 08:59:59,626 | __main__             | INFO     | 🚀 HyperTicky Pro is FULLY OPERATIONAL!
+2025-08-10 08:59:59,626 | __main__             | INFO     | 📞 Support: https://support.hyperticky.com
+2025-08-10 08:59:59,626 | __main__             | INFO     | 📖 Docs: https://docs.hyperticky.com
+2025-08-10 08:59:59,626 | __main__             | INFO     | ============================================================
+2025-08-10 09:02:58,838 | __main__             | INFO     | 🔧 Initializing HyperTicky Pro...
+2025-08-10 09:02:58,838 | __main__             | INFO     | [INIT] Initializing HyperTicky Pro components...
+2025-08-10 09:02:59,110 | __main__             | INFO     | ✅ Secure configuration loaded
+2025-08-10 09:02:59,110 | __main__             | INFO     | ✅ Licensed persistent views registered
+2025-08-10 09:02:59,111 | __main__             | INFO     | ✅ HyperTicky Pro initialized successfully
+2025-08-10 09:02:59,111 | __main__             | INFO     | 🚀 Starting HyperTicky Pro...
+2025-08-10 09:02:59,111 | discord.client       | INFO     | logging in using static token
+2025-08-10 09:02:59,944 | __main__             | INFO     | 🚀 Starting HyperTicky Pro setup process...
+2025-08-10 09:02:59,945 | __main__             | INFO     | 🔐 Validating license...
+2025-08-10 09:02:59,945 | __main__             | ERROR    | ❌ License validation failed: License validation failed
+2025-08-10 09:02:59,946 | __main__             | INFO     | 🔄 Continuing in trial mode...
+2025-08-10 09:02:59,946 | __main__             | INFO     | 🗄️ Initializing database...
+2025-08-10 09:03:04,041 | database             | ERROR    | Failed to connect to MariaDB: (2003, "Can't connect to MySQL server on 'localhost'")
+2025-08-10 09:03:04,042 | database             | INFO     | Falling back to SQLite
+2025-08-10 09:03:04,050 | __main__             | INFO     | ✅ Database connection established
+2025-08-10 09:03:04,051 | __main__             | INFO     | ✅ Database functionality verified
+2025-08-10 09:03:04,051 | __main__             | INFO     | 📦 Loading cogs based on license tier...
+2025-08-10 09:03:04,051 | __main__             | INFO     | 📋 Loading core cogs...
+2025-08-10 09:03:04,055 | __main__             | INFO     |   ✅ tickets - Core ticket management
+2025-08-10 09:03:04,055 | __main__             | INFO     |   ✅ priorities - Priority system
+2025-08-10 09:03:04,056 | __main__             | INFO     | 🔐 Loading licensed features...
+2025-08-10 09:03:04,056 | __main__             | INFO     |   🔒 reports - Requires higher license (current: trial)
+2025-08-10 09:03:04,056 | __main__             | INFO     |   🔒 applications - Requires higher license (current: trial)
+2025-08-10 09:03:04,056 | __main__             | INFO     |   🔒 suggestions - Requires higher license (current: trial)
+2025-08-10 09:03:04,056 | __main__             | INFO     |   🔒 faq_system - Requires higher license (current: trial)
+2025-08-10 09:03:04,056 | __main__             | INFO     |   🔒 canned_responses - Requires higher license (current: trial)
+2025-08-10 09:03:04,056 | __main__             | INFO     |   🔒 advanced_analytics - Requires higher license (current: trial)
+2025-08-10 09:03:04,057 | __main__             | INFO     | 🛠️ Loading utility cogs...
+2025-08-10 09:03:04,058 | __main__             | INFO     |   ✅ restart_recovery - System recovery and monitoring
+2025-08-10 09:03:04,067 | __main__             | INFO     |   ✅ updater - Auto-update system
+2025-08-10 09:03:04,068 | __main__             | INFO     |   ✅ statistics - Statistics system (Event-driven)
+2025-08-10 09:03:04,068 | __main__             | INFO     | 📦 Cog loading complete: 5 loaded, 6 skipped
+2025-08-10 09:03:04,068 | __main__             | INFO     | 📊 Setting up event-driven statistics...
+2025-08-10 09:03:04,069 | __main__             | INFO     | ✅ Statistics system ready - 2 auto-update targets loaded
+2025-08-10 09:03:04,069 | __main__             | INFO     | 🎨 Updating UI components...
+2025-08-10 09:03:06,082 | __main__             | INFO     | ✅ Updated category options: Billing Issue, Bug Report, General Support, Report Mod Abuse, Report Player
+2025-08-10 09:03:06,083 | __main__             | INFO     | 🎯 HyperTicky Pro setup completed successfully
+2025-08-10 09:03:06,749 | discord.gateway      | INFO     | Shard ID None has connected to Gateway (Session ID: 279b7afa5704bb6385616eca3c5a4e94).
+2025-08-10 09:03:08,766 | __main__             | INFO     | ============================================================
+2025-08-10 09:03:08,767 | __main__             | INFO     | 🎫 HyperTicky Pro - READY FOR SERVICE
+2025-08-10 09:03:08,768 | __main__             | INFO     | 🤖 Bot: HyperTickets#7962 (ID: 1028817148539322388)
+2025-08-10 09:03:08,769 | __main__             | INFO     | ⏱️ Startup Time: 9.66 seconds
+2025-08-10 09:03:08,769 | __main__             | INFO     | 🌐 Guilds: 2 connected
+2025-08-10 09:03:08,770 | __main__             | INFO     | 👥 Users: 42 total
+2025-08-10 09:03:08,771 | __main__             | INFO     | 🔧 Cogs: 5 loaded
+2025-08-10 09:03:08,771 | __main__             | INFO     | ✅ Target Guild: Hyper Abyss (32 members)
+2025-08-10 09:03:08,772 | __main__             | INFO     | 📜 License: TRIAL MODE
+2025-08-10 09:03:08,772 | __main__             | INFO     | 🎯 Trial: 14 days remaining
+2025-08-10 09:03:08,772 | __main__             | INFO     | 🔄 Syncing slash commands...
+2025-08-10 09:03:08,773 | __main__             | INFO     |   ✅ TicketCog: 4 commands registered
+2025-08-10 09:03:08,773 | __main__             | INFO     |   ✅ PrioritiesCog: 4 commands registered
+2025-08-10 09:03:08,774 | __main__             | INFO     |   ✅ RestartRecoveryCog: 4 commands registered
+2025-08-10 09:03:08,775 | __main__             | INFO     |   ✅ UpdaterCog: 1 commands registered
+2025-08-10 09:03:08,775 | __main__             | INFO     |   ✅ StatisticsCog: 5 commands registered
+2025-08-10 09:03:09,161 | __main__             | INFO     | ✅ Command sync complete: 18 commands active
+2025-08-10 09:03:09,161 | __main__             | INFO     | 📋 Active commands: setup_panel, add_category, remove_category, set_priority, add_priority, remove_priority, list_priorities, priority_info, reload_cog, restart_info, force_stats_update, health_check, update, post_statistics, ticket_stats, user_stats, analytics_dashboard, cleanup_statistics
+2025-08-10 09:03:09,162 | __main__             | INFO     | 🔄 Auto-refreshing existing panels...
+2025-08-10 09:03:23,646 | __main__             | INFO     |   ✅ Ticket panel refreshed in #application-panel
+2025-08-10 09:03:24,150 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-panel
+2025-08-10 09:03:24,352 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-panel
+2025-08-10 09:03:25,274 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-toastytoast007-general-support
+2025-08-10 09:03:25,774 | __main__             | INFO     |   ✅ Ticket panel refreshed in #report-mod-abuse-toastytoast007
+2025-08-10 09:03:26,186 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-toastytoast007-billing-issue
+2025-08-10 09:03:26,931 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-toastytoast007-general-support
+2025-08-10 09:03:27,480 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-howdoyoudosir-general-support
+2025-08-10 09:03:27,482 | __main__             | INFO     | ✅ Auto-refresh complete: 8 panels updated
+2025-08-10 09:03:27,484 | __main__             | INFO     | 🎯 Feature Status (License: TRIAL):
+2025-08-10 09:03:27,485 | __main__             | INFO     |   ✅ Core Ticketing
+2025-08-10 09:03:27,486 | __main__             | INFO     |   🔒 Player/Mod Reports (requires upgrade)
+2025-08-10 09:03:27,486 | __main__             | INFO     |   🔒 Staff Applications (requires upgrade)
+2025-08-10 09:03:27,488 | __main__             | INFO     |   🔒 Community Suggestions (requires upgrade)
+2025-08-10 09:03:27,492 | __main__             | INFO     |   🔒 Advanced Analytics (requires upgrade)
+2025-08-10 09:03:27,492 | __main__             | INFO     |   🔒 Multi-Guild Support (requires upgrade)
+2025-08-10 09:03:27,493 | __main__             | INFO     |   🔒 White Label Branding (requires upgrade)
+2025-08-10 09:03:27,495 | __main__             | INFO     | ============================================================
+2025-08-10 09:03:27,496 | __main__             | INFO     | 🚀 HyperTicky Pro is FULLY OPERATIONAL!
+2025-08-10 09:03:27,497 | __main__             | INFO     | 📞 Support: https://support.hyperticky.com
+2025-08-10 09:03:27,498 | __main__             | INFO     | 📖 Docs: https://docs.hyperticky.com
+2025-08-10 09:03:27,498 | __main__             | INFO     | ============================================================
+2025-08-10 09:05:33,059 | discord.app_commands.tree | ERROR    | Ignoring exception in command 'user_stats'
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\discord\app_commands\commands.py", line 857, in _do_call
+    return await self._callback(self.binding, interaction, **params)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\Desktop\HyperTicky - Copy\commercial_licensing.py", line 618, in wrapper
+    raise PermissionError(f"Feature '{feature}' requires higher license tier (current: {tier})")
+PermissionError: Feature 'advanced_stats' requires higher license tier (current: trial)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\discord\app_commands\tree.py", line 1310, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\discord\app_commands\commands.py", line 883, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\discord\app_commands\commands.py", line 876, in _do_call
+    raise CommandInvokeError(self, e) from e
+discord.app_commands.errors.CommandInvokeError: Command 'user_stats' raised an exception: PermissionError: Feature 'advanced_stats' requires higher license tier (current: trial)
+2025-08-10 09:07:33,728 | __main__             | INFO     | 🔧 Initializing HyperTicky Pro...
+2025-08-10 09:07:33,730 | __main__             | INFO     | [INIT] Initializing HyperTicky Pro components...
+2025-08-10 09:07:33,775 | __main__             | INFO     | ✅ Secure configuration loaded
+2025-08-10 09:07:33,776 | __main__             | INFO     | ✅ Licensed persistent views registered
+2025-08-10 09:07:33,777 | __main__             | INFO     | ✅ HyperTicky Pro initialized successfully
+2025-08-10 09:07:33,777 | __main__             | INFO     | 🚀 Starting HyperTicky Pro...
+2025-08-10 09:07:33,778 | discord.client       | INFO     | logging in using static token
+2025-08-10 09:07:34,548 | __main__             | INFO     | 🚀 Starting HyperTicky Pro setup process...
+2025-08-10 09:07:34,548 | __main__             | INFO     | 🔐 Validating license...
+2025-08-10 09:07:34,549 | __main__             | INFO     | ✅ License VALID - Tier: ENTERPRISE (perpetual)
+2025-08-10 09:07:34,550 | __main__             | INFO     | 🗄️ Initializing database...
+2025-08-10 09:07:38,632 | database             | ERROR    | Failed to connect to MariaDB: (2003, "Can't connect to MySQL server on 'localhost'")
+2025-08-10 09:07:38,632 | database             | INFO     | Falling back to SQLite
+2025-08-10 09:07:38,646 | __main__             | INFO     | ✅ Database connection established
+2025-08-10 09:07:38,647 | __main__             | INFO     | ✅ Database functionality verified
+2025-08-10 09:07:38,647 | __main__             | INFO     | 📦 Loading cogs based on license tier...
+2025-08-10 09:07:38,648 | __main__             | INFO     | 📋 Loading core cogs...
+2025-08-10 09:07:38,660 | __main__             | INFO     |   ✅ tickets - Core ticket management
+2025-08-10 09:07:38,666 | __main__             | INFO     |   ✅ priorities - Priority system
+2025-08-10 09:07:38,666 | __main__             | INFO     | 🔐 Loading licensed features...
+2025-08-10 09:07:38,699 | __main__             | ERROR    |   ❌ cogs.reports - Load failed: name 'app_commands' is not defined
+2025-08-10 09:07:38,717 | __main__             | INFO     |   ✅ applications - Staff application system (Licensed)
+2025-08-10 09:07:38,717 | __main__             | INFO     |   ✅ applications - Staff application system
+2025-08-10 09:07:38,734 | __main__             | INFO     |   ✅ suggestions - Community suggestion system (Licensed)
+2025-08-10 09:07:38,734 | __main__             | INFO     |   ✅ suggestions - Community suggestion system
+2025-08-10 09:07:38,754 | __main__             | INFO     |   ✅ user_experience - FAQ and user experience features (Licensed)
+2025-08-10 09:07:38,754 | __main__             | INFO     |   ✅ faq_system - FAQ and user experience features
+2025-08-10 09:07:38,793 | __main__             | INFO     |   ✅ enhancements - Canned responses and automation (Licensed)
+2025-08-10 09:07:38,794 | __main__             | INFO     |   ✅ canned_responses - Canned responses and automation
+2025-08-10 09:07:38,799 | __main__             | INFO     |   ✅ statistics - Advanced analytics and reporting (Licensed)
+2025-08-10 09:07:38,799 | __main__             | INFO     |   ✅ advanced_analytics - Advanced analytics and reporting
+2025-08-10 09:07:38,800 | __main__             | INFO     | 🛠️ Loading utility cogs...
+2025-08-10 09:07:38,804 | __main__             | INFO     |   ✅ restart_recovery - System recovery and monitoring
+2025-08-10 09:07:38,811 | __main__             | INFO     |   ✅ updater - Auto-update system
+2025-08-10 09:07:38,811 | __main__             | ERROR    |   ❌ cogs.statistics - Unexpected error: Extension 'cogs.statistics' is already loaded.
+2025-08-10 09:07:38,811 | __main__             | INFO     | 📦 Cog loading complete: 9 loaded, 1 skipped
+2025-08-10 09:07:38,811 | __main__             | INFO     | 📊 Setting up event-driven statistics...
+2025-08-10 09:07:38,812 | __main__             | INFO     | ✅ Statistics system ready - 2 auto-update targets loaded
+2025-08-10 09:07:38,812 | __main__             | INFO     | 🎨 Updating UI components...
+2025-08-10 09:07:40,823 | __main__             | INFO     | ✅ Updated category options: Billing Issue, Bug Report, General Support, Report Mod Abuse, Report Player
+2025-08-10 09:07:40,824 | __main__             | INFO     | 🎯 HyperTicky Pro setup completed successfully
+2025-08-10 09:07:41,393 | discord.gateway      | INFO     | Shard ID None has connected to Gateway (Session ID: 3347227879d4bb1c0f8087c1cb338129).
+2025-08-10 09:07:43,414 | __main__             | INFO     | ============================================================
+2025-08-10 09:07:43,415 | __main__             | INFO     | 🎫 HyperTicky Pro - READY FOR SERVICE
+2025-08-10 09:07:43,417 | __main__             | INFO     | 🤖 Bot: HyperTickets#7962 (ID: 1028817148539322388)
+2025-08-10 09:07:43,417 | __main__             | INFO     | ⏱️ Startup Time: 9.64 seconds
+2025-08-10 09:07:43,418 | __main__             | INFO     | 🌐 Guilds: 2 connected
+2025-08-10 09:07:43,419 | __main__             | INFO     | 👥 Users: 42 total
+2025-08-10 09:07:43,419 | __main__             | INFO     | 🔧 Cogs: 9 loaded
+2025-08-10 09:07:43,420 | __main__             | INFO     | ✅ Target Guild: Hyper Abyss (32 members)
+2025-08-10 09:07:43,421 | __main__             | INFO     | 📜 License: ENTERPRISE (perpetual)
+2025-08-10 09:07:43,422 | __main__             | INFO     | 🔄 Syncing slash commands...
+2025-08-10 09:07:43,422 | __main__             | INFO     |   ✅ TicketCog: 4 commands registered
+2025-08-10 09:07:43,423 | __main__             | INFO     |   ✅ PrioritiesCog: 4 commands registered
+2025-08-10 09:07:43,423 | __main__             | INFO     |   ✅ ApplicationsCog: 4 commands registered
+2025-08-10 09:07:43,424 | __main__             | INFO     |   ✅ SuggestionsCog: 2 commands registered
+2025-08-10 09:07:43,424 | __main__             | INFO     |   ✅ UserExperienceCog: 9 commands registered
+2025-08-10 09:07:43,425 | __main__             | INFO     |   ✅ EnhancementsCog: 13 commands registered
+2025-08-10 09:07:43,425 | __main__             | INFO     |   ✅ StatisticsCog: 5 commands registered
+2025-08-10 09:07:43,426 | __main__             | INFO     |   ✅ RestartRecoveryCog: 4 commands registered
+2025-08-10 09:07:43,426 | __main__             | INFO     |   ✅ UpdaterCog: 1 commands registered
+2025-08-10 09:07:43,967 | __main__             | INFO     | ✅ Command sync complete: 46 commands active
+2025-08-10 09:07:43,968 | __main__             | INFO     | 📋 Active commands: setup_panel, add_category, remove_category, set_priority, add_priority, remove_priority, list_priorities, priority_info, setup_staff_panel, add_position, remove_position, list_positions, post_suggestion_embed, suggestion_stats, create_template, list_templates, remove_template, faq, add_faq, faq_stats, search_tickets, survey_analytics, setup_autoresponse, response, add_response, list_responses, remove_response, quick_stats, reload_all_cogs, manage_cogs, sync_commands, status, auto_assign, escalation_rules, bulk_close, response_analytics, post_statistics, ticket_stats, user_stats, analytics_dashboard, cleanup_statistics, reload_cog, restart_info, force_stats_update, health_check, update
+2025-08-10 09:07:43,969 | __main__             | INFO     | 🔄 Auto-refreshing existing panels...
+2025-08-10 09:07:56,998 | __main__             | INFO     |   ✅ Staff panel refreshed in #application-panel
+2025-08-10 09:07:57,194 | __main__             | INFO     |   ✅ Ticket panel refreshed in #application-panel
+2025-08-10 09:07:57,759 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-panel
+2025-08-10 09:07:58,142 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-panel
+2025-08-10 09:07:58,669 | __main__             | INFO     |   ✅ Suggestion panel refreshed in #suggestion-panel
+2025-08-10 09:07:59,471 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-toastytoast007-general-support
+2025-08-10 09:07:59,955 | __main__             | INFO     |   ✅ Ticket panel refreshed in #report-mod-abuse-toastytoast007
+2025-08-10 09:08:00,498 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-toastytoast007-billing-issue
+2025-08-10 09:08:00,923 | __main__             | INFO     |   ✅ Staff panel refreshed in #application-toastytoast007-support-staff
+2025-08-10 09:08:01,514 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-toastytoast007-general-support
+2025-08-10 09:08:01,938 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-howdoyoudosir-general-support
+2025-08-10 09:08:01,939 | __main__             | INFO     | ✅ Auto-refresh complete: 11 panels updated
+2025-08-10 09:08:01,939 | __main__             | INFO     | 🎯 Feature Status (License: ENTERPRISE):
+2025-08-10 09:08:01,940 | __main__             | INFO     |   ✅ Core Ticketing
+2025-08-10 09:08:01,941 | __main__             | INFO     |   ✅ Player/Mod Reports
+2025-08-10 09:08:01,941 | __main__             | INFO     |   ✅ Staff Applications
+2025-08-10 09:08:01,941 | __main__             | INFO     |   ✅ Community Suggestions
+2025-08-10 09:08:01,942 | __main__             | INFO     |   ✅ Advanced Analytics
+2025-08-10 09:08:01,942 | __main__             | INFO     |   ✅ Multi-Guild Support
+2025-08-10 09:08:01,943 | __main__             | INFO     |   ✅ White Label Branding
+2025-08-10 09:08:01,943 | __main__             | INFO     | ============================================================
+2025-08-10 09:08:01,944 | __main__             | INFO     | 🚀 HyperTicky Pro is FULLY OPERATIONAL!
+2025-08-10 09:08:01,944 | __main__             | INFO     | 📞 Support: https://support.hyperticky.com
+2025-08-10 09:08:01,944 | __main__             | INFO     | 📖 Docs: https://docs.hyperticky.com
+2025-08-10 09:08:01,945 | __main__             | INFO     | ============================================================
+2025-08-10 09:23:19,104 | __main__             | INFO     | 🔧 Initializing HyperTicky Pro...
+2025-08-10 09:23:19,104 | __main__             | INFO     | [INIT] Initializing HyperTicky Pro components...
+2025-08-10 09:23:19,116 | __main__             | INFO     | ✅ Secure configuration loaded
+2025-08-10 09:23:19,116 | __main__             | INFO     | ✅ Licensed persistent views registered
+2025-08-10 09:23:19,116 | __main__             | INFO     | ✅ HyperTicky Pro initialized successfully
+2025-08-10 09:23:19,116 | __main__             | INFO     | 🚀 Starting HyperTicky Pro...
+2025-08-10 09:23:19,116 | discord.client       | INFO     | logging in using static token
+2025-08-10 09:23:19,761 | __main__             | INFO     | 🚀 Starting HyperTicky Pro setup process...
+2025-08-10 09:23:19,762 | __main__             | INFO     | 🔐 Validating license...
+2025-08-10 09:23:19,762 | __main__             | INFO     | ✅ License VALID - Tier: ENTERPRISE (perpetual)
+2025-08-10 09:23:19,763 | __main__             | INFO     | 🗄️ Initializing database...
+2025-08-10 09:23:23,860 | database             | ERROR    | Failed to connect to MariaDB: (2003, "Can't connect to MySQL server on 'localhost'")
+2025-08-10 09:23:23,861 | database             | INFO     | Falling back to SQLite
+2025-08-10 09:23:23,874 | __main__             | INFO     | ✅ Database connection established
+2025-08-10 09:23:23,875 | __main__             | INFO     | ✅ Database functionality verified
+2025-08-10 09:23:23,875 | __main__             | INFO     | 📦 Loading cogs based on license tier...
+2025-08-10 09:23:23,875 | __main__             | INFO     | 📋 Loading core cogs...
+2025-08-10 09:23:23,877 | __main__             | INFO     |   ✅ tickets - Core ticket management
+2025-08-10 09:23:23,878 | __main__             | INFO     |   ✅ priorities - Priority system
+2025-08-10 09:23:23,879 | __main__             | INFO     | 🔐 Loading licensed features...
+2025-08-10 09:23:23,885 | __main__             | ERROR    |   ❌ cogs.reports - Load failed: name 'app_commands' is not defined
+2025-08-10 09:23:23,891 | __main__             | INFO     |   ✅ applications - Staff application system (Licensed)
+2025-08-10 09:23:23,891 | __main__             | INFO     |   ✅ applications - Staff application system
+2025-08-10 09:23:23,895 | __main__             | INFO     |   ✅ suggestions - Community suggestion system (Licensed)
+2025-08-10 09:23:23,895 | __main__             | INFO     |   ✅ suggestions - Community suggestion system
+2025-08-10 09:23:23,901 | __main__             | INFO     |   ✅ user_experience - FAQ and user experience features (Licensed)
+2025-08-10 09:23:23,901 | __main__             | INFO     |   ✅ faq_system - FAQ and user experience features
+2025-08-10 09:23:23,909 | __main__             | INFO     |   ✅ enhancements - Canned responses and automation (Licensed)
+2025-08-10 09:23:23,909 | __main__             | INFO     |   ✅ canned_responses - Canned responses and automation
+2025-08-10 09:23:23,910 | __main__             | INFO     |   ✅ statistics - Advanced analytics and reporting (Licensed)
+2025-08-10 09:23:23,910 | __main__             | INFO     |   ✅ advanced_analytics - Advanced analytics and reporting
+2025-08-10 09:23:23,910 | __main__             | INFO     | 🛠️ Loading utility cogs...
+2025-08-10 09:23:23,911 | __main__             | INFO     |   ✅ restart_recovery - System recovery and monitoring
+2025-08-10 09:23:23,913 | __main__             | INFO     |   ✅ updater - Auto-update system
+2025-08-10 09:23:23,914 | __main__             | ERROR    |   ❌ cogs.statistics - Unexpected error: Extension 'cogs.statistics' is already loaded.
+2025-08-10 09:23:23,914 | __main__             | INFO     | 📦 Cog loading complete: 9 loaded, 1 skipped
+2025-08-10 09:23:23,914 | __main__             | INFO     | 📊 Setting up event-driven statistics...
+2025-08-10 09:23:23,915 | __main__             | INFO     | ✅ Statistics system ready - 2 auto-update targets loaded
+2025-08-10 09:23:23,915 | __main__             | INFO     | 🎨 Updating UI components...
+2025-08-10 09:23:25,932 | __main__             | INFO     | ✅ Updated category options: Billing Issue, Bug Report, General Support, Report Mod Abuse, Report Player
+2025-08-10 09:23:25,933 | __main__             | INFO     | 🎯 HyperTicky Pro setup completed successfully
+2025-08-10 09:23:26,566 | discord.gateway      | INFO     | Shard ID None has connected to Gateway (Session ID: 8459389fd405565e6d67538bece96ad5).
+2025-08-10 09:23:28,587 | __main__             | INFO     | ============================================================
+2025-08-10 09:23:28,588 | __main__             | INFO     | 🎫 HyperTicky Pro - READY FOR SERVICE
+2025-08-10 09:23:28,589 | __main__             | INFO     | 🤖 Bot: HyperTickets#7962 (ID: 1028817148539322388)
+2025-08-10 09:23:28,589 | __main__             | INFO     | ⏱️ Startup Time: 9.47 seconds
+2025-08-10 09:23:28,590 | __main__             | INFO     | 🌐 Guilds: 2 connected
+2025-08-10 09:23:28,590 | __main__             | INFO     | 👥 Users: 42 total
+2025-08-10 09:23:28,590 | __main__             | INFO     | 🔧 Cogs: 9 loaded
+2025-08-10 09:23:28,591 | __main__             | INFO     | ✅ Target Guild: Hyper Abyss (32 members)
+2025-08-10 09:23:28,591 | __main__             | INFO     | 📜 License: ENTERPRISE (perpetual)
+2025-08-10 09:23:28,591 | __main__             | INFO     | 🔄 Syncing slash commands...
+2025-08-10 09:23:28,592 | __main__             | INFO     |   ✅ TicketCog: 4 commands registered
+2025-08-10 09:23:28,592 | __main__             | INFO     |   ✅ PrioritiesCog: 4 commands registered
+2025-08-10 09:23:28,593 | __main__             | INFO     |   ✅ ApplicationsCog: 4 commands registered
+2025-08-10 09:23:28,593 | __main__             | INFO     |   ✅ SuggestionsCog: 2 commands registered
+2025-08-10 09:23:28,593 | __main__             | INFO     |   ✅ UserExperienceCog: 9 commands registered
+2025-08-10 09:23:28,594 | __main__             | INFO     |   ✅ EnhancementsCog: 13 commands registered
+2025-08-10 09:23:28,594 | __main__             | INFO     |   ✅ StatisticsCog: 5 commands registered
+2025-08-10 09:23:28,595 | __main__             | INFO     |   ✅ RestartRecoveryCog: 4 commands registered
+2025-08-10 09:23:28,595 | __main__             | INFO     |   ✅ UpdaterCog: 1 commands registered
+2025-08-10 09:23:28,823 | __main__             | INFO     | ✅ Command sync complete: 46 commands active
+2025-08-10 09:23:28,823 | __main__             | INFO     | 📋 Active commands: setup_panel, add_category, remove_category, set_priority, add_priority, remove_priority, list_priorities, priority_info, setup_staff_panel, add_position, remove_position, list_positions, post_suggestion_embed, suggestion_stats, create_template, list_templates, remove_template, faq, add_faq, faq_stats, search_tickets, survey_analytics, setup_autoresponse, response, add_response, list_responses, remove_response, quick_stats, reload_all_cogs, manage_cogs, sync_commands, status, auto_assign, escalation_rules, bulk_close, response_analytics, post_statistics, ticket_stats, user_stats, analytics_dashboard, cleanup_statistics, reload_cog, restart_info, force_stats_update, health_check, update
+2025-08-10 09:23:28,824 | __main__             | INFO     | 🔄 Auto-refreshing existing panels...
+2025-08-10 09:23:40,724 | __main__             | INFO     |   ✅ Staff panel refreshed in #application-panel
+2025-08-10 09:23:40,956 | __main__             | INFO     |   ✅ Ticket panel refreshed in #application-panel
+2025-08-10 09:23:41,570 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-panel
+2025-08-10 09:23:41,773 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-panel
+2025-08-10 09:23:42,394 | __main__             | INFO     |   ✅ Suggestion panel refreshed in #suggestion-panel
+2025-08-10 09:23:43,141 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-toastytoast007-general-support
+2025-08-10 09:23:43,699 | __main__             | INFO     |   ✅ Ticket panel refreshed in #report-mod-abuse-toastytoast007
+2025-08-10 09:23:44,163 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-toastytoast007-billing-issue
+2025-08-10 09:23:44,705 | __main__             | INFO     |   ✅ Staff panel refreshed in #application-toastytoast007-support-staff
+2025-08-10 09:23:45,233 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-toastytoast007-general-support
+2025-08-10 09:23:45,705 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-howdoyoudosir-general-support
+2025-08-10 09:23:45,705 | __main__             | INFO     | ✅ Auto-refresh complete: 11 panels updated
+2025-08-10 09:23:45,705 | __main__             | INFO     | 🎯 Feature Status (License: ENTERPRISE):
+2025-08-10 09:23:45,706 | __main__             | INFO     |   ✅ Core Ticketing
+2025-08-10 09:23:45,706 | __main__             | INFO     |   ✅ Player/Mod Reports
+2025-08-10 09:23:45,706 | __main__             | INFO     |   ✅ Staff Applications
+2025-08-10 09:23:45,706 | __main__             | INFO     |   ✅ Community Suggestions
+2025-08-10 09:23:45,706 | __main__             | INFO     |   ✅ Advanced Analytics
+2025-08-10 09:23:45,706 | __main__             | INFO     |   ✅ Multi-Guild Support
+2025-08-10 09:23:45,707 | __main__             | INFO     |   ✅ White Label Branding
+2025-08-10 09:23:45,707 | __main__             | INFO     | ============================================================
+2025-08-10 09:23:45,707 | __main__             | INFO     | 🚀 HyperTicky Pro is FULLY OPERATIONAL!
+2025-08-10 09:23:45,707 | __main__             | INFO     | 📞 Support: https://support.hyperticky.com
+2025-08-10 09:23:45,708 | __main__             | INFO     | 📖 Docs: https://docs.hyperticky.com
+2025-08-10 09:23:45,708 | __main__             | INFO     | ============================================================
+2025-08-10 09:31:40,005 | __main__             | INFO     | 🔄 Initiating HyperTicky Pro shutdown...
+2025-08-10 09:31:40,007 | __main__             | INFO     | ✅ Database connection closed
+2025-08-10 09:31:40,008 | __main__             | INFO     | 📊 Session Stats: 0 commands, 0 errors
+2025-08-10 09:31:40,008 | __main__             | INFO     | ⏱️ Total Uptime: 0:08:20.889681
+2025-08-10 09:31:40,009 | __main__             | INFO     | ✅ HyperTicky Pro shutdown complete
+2025-08-10 09:31:51,644 | __main__             | INFO     | 🔧 Initializing HyperTicky Pro...
+2025-08-10 09:31:51,645 | __main__             | INFO     | [INIT] Initializing HyperTicky Pro components...
+2025-08-10 09:31:51,657 | __main__             | INFO     | ✅ Secure configuration loaded
+2025-08-10 09:31:51,657 | __main__             | INFO     | ✅ Licensed persistent views registered
+2025-08-10 09:31:51,657 | __main__             | INFO     | ✅ HyperTicky Pro initialized successfully
+2025-08-10 09:31:51,658 | __main__             | INFO     | 🚀 Starting HyperTicky Pro...
+2025-08-10 09:31:51,658 | discord.client       | INFO     | logging in using static token
+2025-08-10 09:31:52,352 | __main__             | INFO     | 🚀 Starting HyperTicky Pro setup process...
+2025-08-10 09:31:52,352 | __main__             | INFO     | 🔐 Validating license...
+2025-08-10 09:31:52,353 | __main__             | INFO     | ✅ License VALID - Tier: ENTERPRISE (perpetual)
+2025-08-10 09:31:52,354 | __main__             | INFO     | 🗄️ Initializing database...
+2025-08-10 09:31:56,459 | database             | ERROR    | Failed to connect to MariaDB: (2003, "Can't connect to MySQL server on 'localhost'")
+2025-08-10 09:31:56,459 | database             | INFO     | Falling back to SQLite
+2025-08-10 09:31:56,475 | __main__             | INFO     | ✅ Database connection established
+2025-08-10 09:31:56,476 | __main__             | INFO     | ✅ Database functionality verified
+2025-08-10 09:31:56,476 | __main__             | INFO     | 📦 Loading cogs based on license tier...
+2025-08-10 09:31:56,476 | __main__             | INFO     | 📋 Loading core cogs...
+2025-08-10 09:31:56,480 | __main__             | INFO     |   ✅ tickets - Core ticket management
+2025-08-10 09:31:56,481 | __main__             | INFO     |   ✅ priorities - Priority system
+2025-08-10 09:31:56,481 | __main__             | INFO     | 🔐 Loading licensed features...
+2025-08-10 09:31:56,482 | __main__             | ERROR    |   ❌ cogs.reports - Load failed: name 'app_commands' is not defined
+2025-08-10 09:31:56,483 | __main__             | INFO     |   ✅ applications - Staff application system (Licensed)
+2025-08-10 09:31:56,484 | __main__             | INFO     |   ✅ applications - Staff application system
+2025-08-10 09:31:56,485 | __main__             | INFO     |   ✅ suggestions - Community suggestion system (Licensed)
+2025-08-10 09:31:56,485 | __main__             | INFO     |   ✅ suggestions - Community suggestion system
+2025-08-10 09:31:56,487 | __main__             | INFO     |   ✅ user_experience - FAQ and user experience features (Licensed)
+2025-08-10 09:31:56,487 | __main__             | INFO     |   ✅ faq_system - FAQ and user experience features
+2025-08-10 09:31:56,489 | __main__             | INFO     |   ✅ enhancements - Canned responses and automation (Licensed)
+2025-08-10 09:31:56,489 | __main__             | INFO     |   ✅ canned_responses - Canned responses and automation
+2025-08-10 09:31:56,507 | __main__             | INFO     |   ✅ statistics - Advanced analytics and reporting (Licensed)
+2025-08-10 09:31:56,508 | __main__             | INFO     |   ✅ advanced_analytics - Advanced analytics and reporting
+2025-08-10 09:31:56,508 | __main__             | INFO     | 🛠️ Loading utility cogs...
+2025-08-10 09:31:56,509 | __main__             | INFO     |   ✅ restart_recovery - System recovery and monitoring
+2025-08-10 09:31:56,513 | __main__             | INFO     |   ✅ updater - Auto-update system
+2025-08-10 09:31:56,513 | __main__             | ERROR    |   ❌ cogs.statistics - Unexpected error: Extension 'cogs.statistics' is already loaded.
+2025-08-10 09:31:56,513 | __main__             | INFO     | 📦 Cog loading complete: 9 loaded, 1 skipped
+2025-08-10 09:31:56,513 | __main__             | INFO     | 📊 Setting up event-driven statistics...
+2025-08-10 09:31:56,514 | __main__             | INFO     | ✅ Statistics system ready - 2 auto-update targets loaded
+2025-08-10 09:31:56,514 | __main__             | INFO     | 🎨 Updating UI components...
+2025-08-10 09:31:58,519 | __main__             | INFO     | ✅ Updated category options: Billing Issue, Bug Report, General Support, Report Mod Abuse, Report Player
+2025-08-10 09:31:58,519 | __main__             | INFO     | 🎯 HyperTicky Pro setup completed successfully
+2025-08-10 09:31:59,184 | discord.gateway      | INFO     | Shard ID None has connected to Gateway (Session ID: 0a66648dee853d9e37e6d73b3c989a33).
+2025-08-10 09:32:01,251 | __main__             | INFO     | ============================================================
+2025-08-10 09:32:01,253 | __main__             | INFO     | 🎫 HyperTicky Pro - READY FOR SERVICE
+2025-08-10 09:32:01,253 | __main__             | INFO     | 🤖 Bot: HyperTickets#7962 (ID: 1028817148539322388)
+2025-08-10 09:32:01,254 | __main__             | INFO     | ⏱️ Startup Time: 9.59 seconds
+2025-08-10 09:32:01,254 | __main__             | INFO     | 🌐 Guilds: 2 connected
+2025-08-10 09:32:01,255 | __main__             | INFO     | 👥 Users: 42 total
+2025-08-10 09:32:01,255 | __main__             | INFO     | 🔧 Cogs: 9 loaded
+2025-08-10 09:32:01,256 | __main__             | INFO     | ✅ Target Guild: Hyper Abyss (32 members)
+2025-08-10 09:32:01,256 | __main__             | INFO     | 📜 License: ENTERPRISE (perpetual)
+2025-08-10 09:32:01,257 | __main__             | INFO     | 🔄 Syncing slash commands...
+2025-08-10 09:32:01,257 | __main__             | INFO     |   ✅ TicketCog: 4 commands registered
+2025-08-10 09:32:01,258 | __main__             | INFO     |   ✅ PrioritiesCog: 4 commands registered
+2025-08-10 09:32:01,258 | __main__             | INFO     |   ✅ ApplicationsCog: 4 commands registered
+2025-08-10 09:32:01,258 | __main__             | INFO     |   ✅ SuggestionsCog: 2 commands registered
+2025-08-10 09:32:01,258 | __main__             | INFO     |   ✅ UserExperienceCog: 9 commands registered
+2025-08-10 09:32:01,258 | __main__             | INFO     |   ✅ EnhancementsCog: 13 commands registered
+2025-08-10 09:32:01,258 | __main__             | INFO     |   ✅ StatisticsCog: 5 commands registered
+2025-08-10 09:32:01,259 | __main__             | INFO     |   ✅ RestartRecoveryCog: 4 commands registered
+2025-08-10 09:32:01,259 | __main__             | INFO     |   ✅ UpdaterCog: 1 commands registered
+2025-08-10 09:32:01,568 | __main__             | INFO     | ✅ Command sync complete: 46 commands active
+2025-08-10 09:32:01,569 | __main__             | INFO     | 📋 Active commands: setup_panel, add_category, remove_category, set_priority, add_priority, remove_priority, list_priorities, priority_info, setup_staff_panel, add_position, remove_position, list_positions, post_suggestion_embed, suggestion_stats, create_template, list_templates, remove_template, faq, add_faq, faq_stats, search_tickets, survey_analytics, setup_autoresponse, response, add_response, list_responses, remove_response, quick_stats, reload_all_cogs, manage_cogs, sync_commands, status, auto_assign, escalation_rules, bulk_close, response_analytics, post_statistics, ticket_stats, user_stats, analytics_dashboard, cleanup_statistics, reload_cog, restart_info, force_stats_update, health_check, update
+2025-08-10 09:32:01,569 | __main__             | INFO     | 🔄 Auto-refreshing existing panels...
+2025-08-10 09:32:13,601 | __main__             | INFO     |   ✅ Staff panel refreshed in #application-panel
+2025-08-10 09:32:13,851 | __main__             | INFO     |   ✅ Ticket panel refreshed in #application-panel
+2025-08-10 09:32:14,386 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-panel
+2025-08-10 09:32:14,621 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-panel
+2025-08-10 09:32:15,056 | __main__             | INFO     |   ✅ Suggestion panel refreshed in #suggestion-panel
+2025-08-10 09:32:15,920 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-toastytoast007-general-support
+2025-08-10 09:32:16,345 | __main__             | INFO     |   ✅ Ticket panel refreshed in #report-mod-abuse-toastytoast007
+2025-08-10 09:32:16,936 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-toastytoast007-billing-issue
+2025-08-10 09:32:17,454 | __main__             | INFO     |   ✅ Staff panel refreshed in #application-toastytoast007-support-staff
+2025-08-10 09:32:18,024 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-toastytoast007-general-support
+2025-08-10 09:32:18,669 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-howdoyoudosir-general-support
+2025-08-10 09:32:18,944 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-howdoyoudosir-general-support
+2025-08-10 09:32:18,945 | __main__             | INFO     | ✅ Auto-refresh complete: 12 panels updated
+2025-08-10 09:32:18,945 | __main__             | INFO     | 🎯 Feature Status (License: ENTERPRISE):
+2025-08-10 09:32:18,945 | __main__             | INFO     |   ✅ Core Ticketing
+2025-08-10 09:32:18,946 | __main__             | INFO     |   ✅ Player/Mod Reports
+2025-08-10 09:32:18,946 | __main__             | INFO     |   ✅ Staff Applications
+2025-08-10 09:32:18,947 | __main__             | INFO     |   ✅ Community Suggestions
+2025-08-10 09:32:18,947 | __main__             | INFO     |   ✅ Advanced Analytics
+2025-08-10 09:32:18,947 | __main__             | INFO     |   ✅ Multi-Guild Support
+2025-08-10 09:32:18,947 | __main__             | INFO     |   ✅ White Label Branding
+2025-08-10 09:32:18,947 | __main__             | INFO     | ============================================================
+2025-08-10 09:32:18,947 | __main__             | INFO     | 🚀 HyperTicky Pro is FULLY OPERATIONAL!
+2025-08-10 09:32:18,947 | __main__             | INFO     | 📞 Support: https://support.hyperticky.com
+2025-08-10 09:32:18,948 | __main__             | INFO     | 📖 Docs: https://docs.hyperticky.com
+2025-08-10 09:32:18,948 | __main__             | INFO     | ============================================================
+2025-08-10 10:50:50,475 | discord.gateway      | INFO     | Shard ID None has successfully RESUMED session 0a66648dee853d9e37e6d73b3c989a33.
+2025-08-10 11:14:39,687 | discord.gateway      | INFO     | Shard ID None has successfully RESUMED session 0a66648dee853d9e37e6d73b3c989a33.
+2025-08-10 14:29:15,997 | discord.client       | ERROR    | Attempting a reconnect in 1.52s
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\connector.py", line 1532, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\connector.py", line 1148, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\connector.py", line 1179, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\resolver.py", line 40, in resolve
+    infos = await self._loop.getaddrinfo(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.1776.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 939, in getaddrinfo
+    return await self.run_in_executor(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        None, getaddr_func, host, port, family, type, proto, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.1776.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.1776.0_x64__qbz5n2kfra8p0\Lib\socket.py", line 977, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\discord\client.py", line 701, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.1776.0_x64__qbz5n2kfra8p0\Lib\asyncio\tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\discord\gateway.py", line 375, in from_client
+    socket = await client.http.ws_connect(str(url))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\discord\http.py", line 554, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\client.py", line 1067, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\client.py", line 770, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\client.py", line 725, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\connector.py", line 642, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\connector.py", line 1209, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\connector.py", line 1538, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gateway-us-east1-b.discord.gg:443 ssl:default [getaddrinfo failed]
+2025-08-10 14:29:17,693 | discord.client       | ERROR    | Attempting a reconnect in 0.56s
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\connector.py", line 1532, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\connector.py", line 1148, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\connector.py", line 1179, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\resolver.py", line 40, in resolve
+    infos = await self._loop.getaddrinfo(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.1776.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 939, in getaddrinfo
+    return await self.run_in_executor(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        None, getaddr_func, host, port, family, type, proto, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.1776.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.1776.0_x64__qbz5n2kfra8p0\Lib\socket.py", line 977, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\discord\client.py", line 701, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.1776.0_x64__qbz5n2kfra8p0\Lib\asyncio\tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\discord\gateway.py", line 375, in from_client
+    socket = await client.http.ws_connect(str(url))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\discord\http.py", line 554, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\client.py", line 1067, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\client.py", line 770, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\client.py", line 725, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\connector.py", line 642, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\connector.py", line 1209, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\connector.py", line 1538, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gateway-us-east1-b.discord.gg:443 ssl:default [getaddrinfo failed]
+2025-08-10 14:29:18,263 | discord.client       | ERROR    | Attempting a reconnect in 7.19s
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\connector.py", line 1532, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\connector.py", line 1148, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\connector.py", line 1179, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\resolver.py", line 40, in resolve
+    infos = await self._loop.getaddrinfo(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.1776.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 939, in getaddrinfo
+    return await self.run_in_executor(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        None, getaddr_func, host, port, family, type, proto, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.1776.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.1776.0_x64__qbz5n2kfra8p0\Lib\socket.py", line 977, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\discord\client.py", line 701, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.1776.0_x64__qbz5n2kfra8p0\Lib\asyncio\tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\discord\gateway.py", line 375, in from_client
+    socket = await client.http.ws_connect(str(url))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\discord\http.py", line 554, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\client.py", line 1067, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\client.py", line 770, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\client.py", line 725, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\connector.py", line 642, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\connector.py", line 1209, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\aiohttp\connector.py", line 1538, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gateway-us-east1-b.discord.gg:443 ssl:default [getaddrinfo failed]
+2025-08-10 14:34:11,140 | discord.gateway      | INFO     | Shard ID None session has been invalidated.
+2025-08-10 14:37:41,211 | __main__             | INFO     | 🔧 Initializing HyperTicky Pro...
+2025-08-10 14:37:41,212 | __main__             | INFO     | [INIT] Initializing HyperTicky Pro components...
+2025-08-10 14:37:41,231 | __main__             | INFO     | ✅ Secure configuration loaded
+2025-08-10 14:37:41,232 | __main__             | INFO     | ✅ Licensed persistent views registered
+2025-08-10 14:37:41,232 | __main__             | INFO     | ✅ HyperTicky Pro initialized successfully
+2025-08-10 14:37:41,232 | __main__             | INFO     | 🚀 Starting HyperTicky Pro...
+2025-08-10 14:37:41,233 | discord.client       | INFO     | logging in using static token
+2025-08-10 14:37:42,125 | __main__             | INFO     | 🚀 Starting HyperTicky Pro setup process...
+2025-08-10 14:37:42,126 | __main__             | INFO     | 🔐 Validating license...
+2025-08-10 14:37:42,126 | __main__             | INFO     | ✅ License VALID - Tier: ENTERPRISE (perpetual)
+2025-08-10 14:37:42,127 | __main__             | INFO     | 🗄️ Initializing database...
+2025-08-10 14:37:46,188 | database             | ERROR    | Failed to connect to MariaDB: (2003, "Can't connect to MySQL server on 'localhost'")
+2025-08-10 14:37:46,188 | database             | INFO     | Falling back to SQLite
+2025-08-10 14:37:46,215 | __main__             | INFO     | ✅ Database connection established
+2025-08-10 14:37:46,217 | __main__             | INFO     | ✅ Database functionality verified
+2025-08-10 14:37:46,217 | __main__             | INFO     | 📦 Loading cogs based on license tier...
+2025-08-10 14:37:46,217 | __main__             | INFO     | 📋 Loading core cogs...
+2025-08-10 14:37:46,223 | __main__             | INFO     |   ✅ tickets - Core ticket management
+2025-08-10 14:37:46,225 | __main__             | INFO     |   ✅ priorities - Priority system
+2025-08-10 14:37:46,225 | __main__             | INFO     | 🔐 Loading licensed features...
+2025-08-10 14:37:46,227 | __main__             | ERROR    |   ❌ cogs.reports - Load failed: name 'app_commands' is not defined
+2025-08-10 14:37:46,229 | __main__             | INFO     |   ✅ applications - Staff application system (Licensed)
+2025-08-10 14:37:46,229 | __main__             | INFO     |   ✅ applications - Staff application system
+2025-08-10 14:37:46,231 | __main__             | INFO     |   ✅ suggestions - Community suggestion system (Licensed)
+2025-08-10 14:37:46,231 | __main__             | INFO     |   ✅ suggestions - Community suggestion system
+2025-08-10 14:37:46,234 | __main__             | INFO     |   ✅ user_experience - FAQ and user experience features (Licensed)
+2025-08-10 14:37:46,234 | __main__             | INFO     |   ✅ faq_system - FAQ and user experience features
+2025-08-10 14:37:46,239 | __main__             | INFO     |   ✅ enhancements - Canned responses and automation (Licensed)
+2025-08-10 14:37:46,239 | __main__             | INFO     |   ✅ canned_responses - Canned responses and automation
+2025-08-10 14:37:46,249 | __main__             | INFO     |   ✅ statistics - Advanced analytics and reporting (Licensed)
+2025-08-10 14:37:46,249 | __main__             | INFO     |   ✅ advanced_analytics - Advanced analytics and reporting
+2025-08-10 14:37:46,249 | __main__             | INFO     | 🛠️ Loading utility cogs...
+2025-08-10 14:37:46,251 | __main__             | INFO     |   ✅ restart_recovery - System recovery and monitoring
+2025-08-10 14:37:46,259 | __main__             | INFO     |   ✅ updater - Auto-update system
+2025-08-10 14:37:46,260 | __main__             | ERROR    |   ❌ cogs.statistics - Unexpected error: Extension 'cogs.statistics' is already loaded.
+2025-08-10 14:37:46,260 | __main__             | INFO     | 📦 Cog loading complete: 9 loaded, 1 skipped
+2025-08-10 14:37:46,261 | __main__             | INFO     | 📊 Setting up event-driven statistics...
+2025-08-10 14:37:46,263 | __main__             | INFO     | ✅ Statistics system ready - 2 auto-update targets loaded
+2025-08-10 14:37:46,263 | __main__             | INFO     | 🎨 Updating UI components...
+2025-08-10 14:37:48,271 | __main__             | INFO     | ✅ Updated category options: Billing Issue, Bug Report, General Support, Report Mod Abuse, Report Player
+2025-08-10 14:37:48,273 | __main__             | INFO     | 🎯 HyperTicky Pro setup completed successfully
+2025-08-10 14:37:49,071 | discord.gateway      | INFO     | Shard ID None has connected to Gateway (Session ID: 5f364798967df067f6754bf56c3bcae4).
+2025-08-10 14:37:51,107 | __main__             | INFO     | ============================================================
+2025-08-10 14:37:51,107 | __main__             | INFO     | 🎫 HyperTicky Pro - READY FOR SERVICE
+2025-08-10 14:37:51,108 | __main__             | INFO     | 🤖 Bot: HyperTickets#7962 (ID: 1028817148539322388)
+2025-08-10 14:37:51,108 | __main__             | INFO     | ⏱️ Startup Time: 9.88 seconds
+2025-08-10 14:37:51,109 | __main__             | INFO     | 🌐 Guilds: 2 connected
+2025-08-10 14:37:51,109 | __main__             | INFO     | 👥 Users: 42 total
+2025-08-10 14:37:51,110 | __main__             | INFO     | 🔧 Cogs: 9 loaded
+2025-08-10 14:37:51,111 | __main__             | INFO     | ✅ Target Guild: Hyper Abyss (32 members)
+2025-08-10 14:37:51,111 | __main__             | INFO     | 📜 License: ENTERPRISE (perpetual)
+2025-08-10 14:37:51,112 | __main__             | INFO     | 🔄 Syncing slash commands...
+2025-08-10 14:37:51,113 | __main__             | INFO     |   ✅ TicketCog: 4 commands registered
+2025-08-10 14:37:51,113 | __main__             | INFO     |   ✅ PrioritiesCog: 4 commands registered
+2025-08-10 14:37:51,114 | __main__             | INFO     |   ✅ ApplicationsCog: 4 commands registered
+2025-08-10 14:37:51,114 | __main__             | INFO     |   ✅ SuggestionsCog: 2 commands registered
+2025-08-10 14:37:51,115 | __main__             | INFO     |   ✅ UserExperienceCog: 9 commands registered
+2025-08-10 14:37:51,115 | __main__             | INFO     |   ✅ EnhancementsCog: 13 commands registered
+2025-08-10 14:37:51,116 | __main__             | INFO     |   ✅ StatisticsCog: 5 commands registered
+2025-08-10 14:37:51,117 | __main__             | INFO     |   ✅ RestartRecoveryCog: 4 commands registered
+2025-08-10 14:37:51,117 | __main__             | INFO     |   ✅ UpdaterCog: 1 commands registered
+2025-08-10 14:37:51,355 | __main__             | INFO     | ✅ Command sync complete: 46 commands active
+2025-08-10 14:37:51,356 | __main__             | INFO     | 📋 Active commands: setup_panel, add_category, remove_category, set_priority, add_priority, remove_priority, list_priorities, priority_info, setup_staff_panel, add_position, remove_position, list_positions, post_suggestion_embed, suggestion_stats, create_template, list_templates, remove_template, faq, add_faq, faq_stats, search_tickets, survey_analytics, setup_autoresponse, response, add_response, list_responses, remove_response, quick_stats, reload_all_cogs, manage_cogs, sync_commands, status, auto_assign, escalation_rules, bulk_close, response_analytics, post_statistics, ticket_stats, user_stats, analytics_dashboard, cleanup_statistics, reload_cog, restart_info, force_stats_update, health_check, update
+2025-08-10 14:37:51,356 | __main__             | INFO     | 🔄 Auto-refreshing existing panels...
+2025-08-10 14:38:05,810 | __main__             | INFO     |   ✅ Staff panel refreshed in #application-panel
+2025-08-10 14:38:06,123 | __main__             | INFO     |   ✅ Ticket panel refreshed in #application-panel
+2025-08-10 14:38:06,686 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-panel
+2025-08-10 14:38:06,997 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-panel
+2025-08-10 14:38:07,551 | __main__             | INFO     |   ✅ Suggestion panel refreshed in #suggestion-panel
+2025-08-10 14:38:08,472 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-toastytoast007-general-support
+2025-08-10 14:38:09,292 | __main__             | INFO     |   ✅ Ticket panel refreshed in #report-mod-abuse-toastytoast007
+2025-08-10 14:38:09,908 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-toastytoast007-billing-issue
+2025-08-10 14:38:10,626 | __main__             | INFO     |   ✅ Staff panel refreshed in #application-toastytoast007-support-staff
+2025-08-10 14:38:11,077 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-toastytoast007-general-support
+2025-08-10 14:38:12,264 | __main__             | INFO     |   ✅ Ticket panel refreshed in #closed-ticket-howdoyoudosir-general-support
+2025-08-10 14:38:12,495 | __main__             | INFO     |   ✅ Ticket panel refreshed in #closed-ticket-howdoyoudosir-general-support
+2025-08-10 14:38:12,709 | __main__             | INFO     |   ✅ Ticket panel refreshed in #closed-ticket-howdoyoudosir-general-support
+2025-08-10 14:38:12,979 | discord.http         | WARNING  | We are being rate limited. PATCH https://discord.com/api/v10/channels/1403735721017081957/messages/1403735721944154233 responded with 429. Retrying in 5.22 seconds.
+2025-08-10 14:38:18,440 | __main__             | INFO     |   ✅ Ticket panel refreshed in #closed-ticket-howdoyoudosir-general-support
+2025-08-10 14:38:18,441 | __main__             | INFO     | ✅ Auto-refresh complete: 14 panels updated
+2025-08-10 14:38:18,441 | __main__             | INFO     | 🎯 Feature Status (License: ENTERPRISE):
+2025-08-10 14:38:18,442 | __main__             | INFO     |   ✅ Core Ticketing
+2025-08-10 14:38:18,442 | __main__             | INFO     |   ✅ Player/Mod Reports
+2025-08-10 14:38:18,442 | __main__             | INFO     |   ✅ Staff Applications
+2025-08-10 14:38:18,443 | __main__             | INFO     |   ✅ Community Suggestions
+2025-08-10 14:38:18,443 | __main__             | INFO     |   ✅ Advanced Analytics
+2025-08-10 14:38:18,443 | __main__             | INFO     |   ✅ Multi-Guild Support
+2025-08-10 14:38:18,443 | __main__             | INFO     |   ✅ White Label Branding
+2025-08-10 14:38:18,444 | __main__             | INFO     | ============================================================
+2025-08-10 14:38:18,444 | __main__             | INFO     | 🚀 HyperTicky Pro is FULLY OPERATIONAL!
+2025-08-10 14:38:18,444 | __main__             | INFO     | 📞 Support: https://support.hyperticky.com
+2025-08-10 14:38:18,445 | __main__             | INFO     | 📖 Docs: https://docs.hyperticky.com
+2025-08-10 14:38:18,445 | __main__             | INFO     | ============================================================
+2025-08-10 15:35:31,936 | discord.gateway      | WARNING  | Shard ID None has stopped responding to the gateway. Closing and restarting.
+2025-08-10 15:35:32,454 | discord.gateway      | INFO     | Shard ID None session has been invalidated.
+2025-08-10 15:35:38,351 | discord.gateway      | INFO     | Shard ID None has connected to Gateway (Session ID: 40afcbfdc55e60236599c69e14a9f7b8).
+2025-08-10 15:35:40,363 | __main__             | INFO     | ============================================================
+2025-08-10 15:35:40,364 | __main__             | INFO     | 🎫 HyperTicky Pro - READY FOR SERVICE
+2025-08-10 15:35:40,364 | __main__             | INFO     | 🤖 Bot: HyperTickets#7962 (ID: 1028817148539322388)
+2025-08-10 15:35:40,365 | __main__             | INFO     | ⏱️ Startup Time: 3479.13 seconds
+2025-08-10 15:35:40,366 | __main__             | INFO     | 🌐 Guilds: 2 connected
+2025-08-10 15:35:40,366 | __main__             | INFO     | 👥 Users: 42 total
+2025-08-10 15:35:40,367 | __main__             | INFO     | 🔧 Cogs: 9 loaded
+2025-08-10 15:35:40,367 | __main__             | INFO     | ✅ Target Guild: Hyper Abyss (32 members)
+2025-08-10 15:35:40,368 | __main__             | INFO     | 📜 License: ENTERPRISE (perpetual)
+2025-08-10 15:35:40,369 | __main__             | INFO     | 🔄 Auto-refreshing existing panels...
+2025-08-10 15:35:56,170 | __main__             | INFO     |   ✅ Staff panel refreshed in #application-panel
+2025-08-10 15:35:56,405 | __main__             | INFO     |   ✅ Ticket panel refreshed in #application-panel
+2025-08-10 15:35:57,045 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-panel
+2025-08-10 15:35:57,602 | __main__             | INFO     |   ✅ Suggestion panel refreshed in #suggestion-panel
+2025-08-10 15:35:58,419 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-toastytoast007-general-support
+2025-08-10 15:35:58,930 | __main__             | INFO     |   ✅ Ticket panel refreshed in #report-mod-abuse-toastytoast007
+2025-08-10 15:35:59,750 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-toastytoast007-billing-issue
+2025-08-10 15:36:00,366 | __main__             | INFO     |   ✅ Staff panel refreshed in #application-toastytoast007-support-staff
+2025-08-10 15:36:01,081 | __main__             | INFO     |   ✅ Ticket panel refreshed in #ticket-toastytoast007-general-support
+2025-08-10 15:36:01,695 | __main__             | INFO     |   ✅ Ticket panel refreshed in #closed-ticket-howdoyoudosir-general-support
+2025-08-10 15:36:02,024 | __main__             | INFO     |   ✅ Ticket panel refreshed in #closed-ticket-howdoyoudosir-general-support
+2025-08-10 15:36:02,403 | __main__             | INFO     |   ✅ Ticket panel refreshed in #closed-ticket-howdoyoudosir-general-support
+2025-08-10 15:36:02,599 | discord.http         | WARNING  | We are being rate limited. PATCH https://discord.com/api/v10/channels/1403735721017081957/messages/1403735721944154233 responded with 429. Retrying in 5.05 seconds.
+2025-08-10 15:36:07,917 | __main__             | INFO     |   ✅ Ticket panel refreshed in #closed-ticket-howdoyoudosir-general-support
+2025-08-10 15:36:07,917 | __main__             | INFO     | ✅ Auto-refresh complete: 13 panels updated
+2025-08-10 15:36:07,918 | __main__             | INFO     | 🎯 Feature Status (License: ENTERPRISE):
+2025-08-10 15:36:07,918 | __main__             | INFO     |   ✅ Core Ticketing
+2025-08-10 15:36:07,919 | __main__             | INFO     |   ✅ Player/Mod Reports
+2025-08-10 15:36:07,920 | __main__             | INFO     |   ✅ Staff Applications
+2025-08-10 15:36:07,920 | __main__             | INFO     |   ✅ Community Suggestions
+2025-08-10 15:36:07,921 | __main__             | INFO     |   ✅ Advanced Analytics
+2025-08-10 15:36:07,921 | __main__             | INFO     |   ✅ Multi-Guild Support
+2025-08-10 15:36:07,922 | __main__             | INFO     |   ✅ White Label Branding
+2025-08-10 15:36:07,922 | __main__             | INFO     | ============================================================
+2025-08-10 15:36:07,923 | __main__             | INFO     | 🚀 HyperTicky Pro is FULLY OPERATIONAL!
+2025-08-10 15:36:07,923 | __main__             | INFO     | 📞 Support: https://support.hyperticky.com
+2025-08-10 15:36:07,924 | __main__             | INFO     | 📖 Docs: https://docs.hyperticky.com
+2025-08-10 15:36:07,925 | __main__             | INFO     | ============================================================

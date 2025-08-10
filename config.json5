@@ -1,0 +1,110 @@
+{
+  // Bot Configuration
+  "bot_token": "MTAyODgxNzE0ODUzOTMyMjM4OA.G0uxY5.BFvu-xpW-IeKk10kzN9eTWb3xzYXDx0F-rkRGg",
+  "guild_id": 1373757443087007894,
+  
+  // Database Configuration
+  "database": {
+    "type": "mariadb",
+    "host": "localhost",
+    "port": 3306,
+    "user": "your_username",
+    "password": "your_password", 
+    "database": "discord_tickets",
+    "charset": "utf8mb4",
+    "sqlite_file": "tickets.db"
+  },
+ 
+  "license": {
+    "key": "TRIAL_LICENSE_KEY",
+    "tier": "trial"
+  },
+  
+  "security": {
+    "max_tickets_per_user": 5,
+    "rate_limit_window": 300,
+    "max_requests_per_window": 10,
+    "enable_audit_log": true
+  },
+  
+  "customization": {
+    "brand_name": "HyperTicky Pro",
+    "support_url": "https://support.hyperticky.com",
+    "custom_footer": "Powered by HyperTicky Pro",
+    "primary_color": "#0099FF",
+    "success_color": "#00FF00",
+    "warning_color": "#FFAA00",
+    "error_color": "#FF0000"
+  },
+ 
+  "updates": {
+    "github_owner": "yourusername",
+    "github_repo": "discord-ticket-bot",
+    "github_token": ""
+  },
+  
+  "roles": {
+    "member": 1374896713583689849,
+    "donator": 1402610835855114350,
+    "vip": 1402610976754499594,
+    "support": 1402619806225793165,
+    "moderator": 1374849071193526343,
+    "admin": 1374849257378549902
+  },
+  
+  "channels": {
+    "ticket_panel": 1402611734178431037,
+    "staff_panel": 1402611638657613915
+  },
+  
+  "categories": {
+    "tickets": 1402611193486508052,
+    "archive": 1402611408683798652
+  },
+  
+  "default_ticket_categories": [
+    "Bug Report",
+    "General Support",
+    "Billing Issue", 
+    "Report Player",
+    "Report Mod Abuse"
+  ],
+  
+  "default_priorities": [
+    {
+      "name": "low",
+      "description": "Non-critical issues",
+      "color": "#00FF00",
+      "score_threshold": 0
+    },
+    {
+      "name": "medium",
+      "description": "Important but not urgent", 
+      "color": "#FFFF00",
+      "score_threshold": 3
+    },
+    {
+      "name": "high",
+      "description": "Critical issues",
+      "color": "#FF0000",
+      "score_threshold": 6
+    }
+  ],
+  
+  "role_priorities": {
+    "1374896713583689849": 1,
+    "1402610835855114350": 2,
+    "1402610976754499594": 3
+  },
+  
+  "features": {
+    "auto_close_days": 14,
+    "rate_limit_tickets": 2,
+    "rate_limit_window": 300,
+    "enable_satisfaction_survey": true,
+    "enable_faq_integration": true,
+    "enable_advanced_analytics": false,
+    "enable_multi_guild": false,
+    "high_priority_alert": true
+  }
+}

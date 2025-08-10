@@ -1,0 +1,150 @@
+# ===== HyperTicky Pro v2.0.0 - Complete Dependencies =====
+# Professional Discord Ticket Management System
+# https://hyperticky.com
+
+# ===== CORE DISCORD FUNCTIONALITY =====
+discord.py>=2.3.2
+# Discord API wrapper for Python with slash commands and UI components
+
+# ===== DATABASE DRIVERS =====
+aiosqlite>=0.19.0
+# Async SQLite driver for Python - default database option
+aiomysql>=0.2.0
+# Async MySQL/MariaDB driver - production database option
+
+# ===== CONFIGURATION & SERIALIZATION =====
+json5>=0.9.14
+# Enhanced JSON with comments and trailing commas for config files
+orjson>=3.9.5
+# Fast JSON library for improved performance (optional but recommended)
+
+# ===== HTTP CLIENT & NETWORKING =====
+aiohttp>=3.8.5
+# Async HTTP client for license validation and API requests
+
+# ===== CRYPTOGRAPHY & SECURITY =====
+cryptography>=41.0.4
+# License encryption, signature verification, and security features
+
+# ===== SYSTEM MONITORING & HARDWARE =====
+psutil>=5.9.5
+# System and process monitoring, memory usage, hardware info
+
+# ===== PLATFORM-SPECIFIC DEPENDENCIES =====
+# Windows Management Instrumentation (Windows only)
+wmi>=1.5.1; sys_platform == "win32"
+# Required for Windows hardware fingerprinting
+
+# Performance optimization (Unix/Linux/macOS only)
+uvloop>=0.17.0; sys_platform != "win32"
+# High-performance event loop for asyncio
+
+# ===== LOGGING & DEBUGGING =====
+colorlog>=6.7.0
+# Enhanced colored logging output for development and debugging
+
+# ===== TEXT PROCESSING & SEARCH =====
+python-levenshtein>=0.21.1
+# Fuzzy string matching for advanced search features and FAQ system
+fuzzywuzzy>=0.18.0
+# String similarity matching for intelligent search
+
+# ===== DATE & TIME HANDLING =====
+python-dateutil>=2.8.2
+# Enhanced date/time parsing and timezone handling
+
+# ===== DATA VALIDATION & SANITIZATION =====
+bleach>=6.0.0
+# HTML sanitization and XSS prevention for user inputs
+validators>=0.22.0
+# Input validation for URLs, emails, and other data types
+
+# ===== PERFORMANCE & CACHING =====
+cachetools>=5.3.1
+# LRU and TTL caching for performance optimization
+aiocache>=0.12.2
+# Async caching layer for database queries
+
+# ===== BACKUP & COMPRESSION =====
+aiofiles>=23.2.1
+# Async file operations for backup and transcript generation
+
+# ===== MONITORING & METRICS =====
+prometheus-client>=0.17.1
+# Metrics collection for enterprise monitoring (Enterprise tier)
+
+# ===== DEVELOPMENT DEPENDENCIES =====
+# Uncomment for development environment
+# pytest>=7.4.0
+# pytest-asyncio>=0.21.1
+# pytest-cov>=4.1.0
+# black>=23.7.0
+# flake8>=6.0.0
+# mypy>=1.5.1
+# pre-commit>=3.3.3
+
+# ===== OPTIONAL ENTERPRISE FEATURES =====
+# Uncomment for enterprise analytics and reporting
+# pandas>=2.0.3
+# numpy>=1.24.3
+# matplotlib>=3.7.2
+# seaborn>=0.12.2
+
+# ===== DEPLOYMENT & CONTAINERIZATION =====
+# Uncomment for Docker deployment
+# gunicorn>=21.2.0
+# supervisor>=4.2.5
+
+# ===== REQUIREMENTS BY LICENSE TIER =====
+#
+# TRIAL TIER:
+# - discord.py, aiosqlite, json5, aiohttp, psutil, cryptography
+# - Platform-specific: wmi (Windows) or uvloop (Unix)
+#
+# BASIC TIER:
+# - All Trial requirements
+# - bleach, validators (enhanced security)
+# - python-dateutil (better time handling)
+#
+# PROFESSIONAL TIER:
+# - All Basic requirements
+# - cachetools, aiocache (performance optimization)
+# - python-levenshtein, fuzzywuzzy (advanced search)
+# - aiofiles (async file operations)
+# - colorlog (enhanced logging)
+# - orjson (performance)
+#
+# ENTERPRISE TIER:
+# - All Professional requirements
+# - prometheus-client (monitoring)
+# - Optional: pandas, numpy, matplotlib (advanced analytics)
+#
+# ===== INSTALLATION NOTES =====
+#
+# For minimal installation (Trial/Basic):
+# pip install discord.py>=2.3.2 aiosqlite>=0.19.0 json5>=0.9.14 aiohttp>=3.8.5 psutil>=5.9.5 cryptography>=41.0.4
+#
+# For full installation:
+# pip install -r requirements.txt
+#
+# For development:
+# pip install -r requirements.txt -r requirements-dev.txt
+#
+# Platform-specific notes:
+# - Windows: Requires Visual C++ Build Tools for some cryptography dependencies
+# - Linux: May require python3-dev build-essential for compilation
+# - macOS: May require Xcode Command Line Tools
+#
+# ===== VERSION COMPATIBILITY =====
+# Python: 3.8+ (3.11+ recommended for best performance)
+# Discord.py: 2.3+ (for latest slash command features)
+# SQLite: 3.35+ (for JSON functions, included with Python 3.8+)
+# MariaDB: 10.6+ / MySQL: 8.0+ (for production deployments)
+#
+# ===== SECURITY CONSIDERATIONS =====
+# All dependencies are pinned to minimum versions for security
+# Regular updates recommended for security patches
+# Some optional dependencies may require additional security review
+#
+# Last updated: 2025-08-10
+# Compatible with: HyperTicky Pro v2.0.0
